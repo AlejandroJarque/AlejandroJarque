@@ -28,8 +28,9 @@ Aplicación para gestionar clientes, contactos y actividades, con 120 tests auto
 
 ## 🌱 Ahora mismo
 
-- Aprendiendo Java y Dart en el ciclo
-- Practicando Git y GitHub con issues, ramas y pull requests
+- Terminando la web del luthier
+- Mejorando la API de Nexora
+- Formándome en Java y Dart en el ciclo
 
 ## 📫 Contacto
 
