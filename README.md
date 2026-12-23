@@ -1,16 +1,33 @@
-## Hi there 👋
-
 # Hola, soy Alejandro 👋
 
-Estudio primero de **DAM** (Desarrollo de Aplicaciones Multiplataforma) en STUCOM, Barcelona. Antes hice un bootcamp de PHP y Laravel, donde empecé a desarrollar aplicaciones web.
+### Estudiante de DAM en Barcelona · Busco prácticas como desarrollador
 
-**Busco prácticas como desarrollador** para seguir aprendiendo en un equipo y en proyectos reales.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 
-## En qué estoy ahora
+Empecé mi trayectoria con un bootcamp de PHP y Laravel en Barcelona activa, y ahora estudio primero de **DAM** (Desarrollo de Aplicaciones Multiplataforma) en STUCOM.
+
+## 🚀 Proyectos
+
+**[Web para un taller de luthier](https://github.com/AlejandroJarque/LUTHIER-WEB_Project)** · Next.js, TypeScript y Tailwind CSS
+Web en tres idiomas para un cliente real, hecha entre dos personas. He trabajado en la portada y en las secciones de presentación, servicios y contacto. *En desarrollo.*
+
+**[Nexora CRM](https://github.com/AlejandroJarque/NEXORA-CRM_VibeCodingProject)** · Laravel, API REST y PHPUnit
+Aplicación para gestionar clientes, contactos y actividades, con 120 tests automáticos. Proyecto de vibe coding.
+
+## 🌱 Ahora mismo
 
 - Aprendiendo Java y Dart en el ciclo
-- Desarrollando en equipo la web de un taller de luthier con Next.js y TypeScript
+- Practicando Git y GitHub con issues, ramas y pull requests
 
-## Contacto
+## 📫 Contacto
 
-- [LinkedIn](https://www.linkedin.com/in/jarquealejandro/)
+[LinkedIn](https://www.linkedin.com/in/jarquealejandro/)
