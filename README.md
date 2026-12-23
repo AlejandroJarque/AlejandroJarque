@@ -16,14 +16,14 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-Empecé mi trayectoria con un bootcamp de PHP y Laravel en Barcelona activa, y ahora estudio primero de **DAM** (Desarrollo de Aplicaciones Multiplataforma) en STUCOM.
+Empecé mi trayectoria con un bootcamp de PHP y Laravel en Barcelona Activa, y ahora estudio primero de **DAM** (Desarrollo de Aplicaciones Multiplataforma) en STUCOM.
 
 ## 🚀 Proyectos
 
-**[Web para un taller de luthier](https://github.com/AlejandroJarque/LUTHIER-WEB_Project)** · Next.js, TypeScript y Tailwind CSS
+**[Web para un taller de luthier](https://github.com/AlejandroJarque/LUTHIER-WEB_Project)** · Next.js, TypeScript y Tailwind CSS <br>
 Web en tres idiomas para un cliente real, hecha entre dos personas. He trabajado en la portada y en las secciones de presentación, servicios y contacto. *En desarrollo.*
 
-**[Nexora CRM](https://github.com/AlejandroJarque/NEXORA-CRM_VibeCodingProject)** · Laravel, API REST y PHPUnit
+**[Nexora CRM](https://github.com/AlejandroJarque/NEXORA-CRM_VibeCodingProject)** · Laravel, API REST y PHPUnit <br>
 Aplicación para gestionar clientes, contactos y actividades, con 120 tests automáticos. Proyecto de vibe coding.
 
 ## 🌱 Ahora mismo
